@@ -1,0 +1,6 @@
+id,name,email,password,role
+1,"Chase Nowlin",cnowlin@iastate.edu,$2b$10$f2mXjffz0HWHDlB/uqnCvulRa/UntuZ69O6Lrc/pPr9uNBokbxbXa,admin
+2,testadmin,admin@gmail.com,$2b$10$/k0S.IM6tY.X0AXgsYjYseG77KbiiNoyYs/EM52tm.FhvoI5HzO86,admin
+3,test1,test1@gmail.com,$2b$10$/mCCsE/3bFkW3F0jzxF/lO.D3GEupuqqu0UwU7vM5i9UpoTXP5iMK,user
+4,admin111,admin1@gmail.com,$2b$10$ZBYeF8l75ERM6Z.Om3G2sOoQpcGurVtPjttKf6Ff9d0Jy/Ma0.U2i,admin
+5,teastinsa,askdms@gmail.com,$2b$10$jscStWcZIaT2Ifa8vJkMBuWVZURzCqMoGbh/OHJvzLDUntEJtG1Ri,user

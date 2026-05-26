@@ -1,0 +1,16 @@
+id,year,title,description,image_url
+1,1937,"Bell Laboratories Model K","George Stibitz builds the 'Model K' relay calculator on his kitchen table, proving that relays could perform logic and calculate binary addition.",/1937BellLaboratories.jpg
+2,1940,"Complex Number Calculator (CNC)","Bell Labs completes the CNC. George Stibitz demonstrates the first remote computing by sending commands to it over a teletype from Dartmouth College.",/1940cnc.jpg
+3,1942,"Atanasoff-Berry Computer (ABC)","Invented right at Iowa State University by John Vincent Atanasoff and Clifford Berry, the ABC is the first automatic electronic digital computer.",/1942abc.jpg
+4,1944,"Colossus Computer","Designed by Tommy Flowers, Colossus becomes the world's first programmable, electronic, digital computer, used successfully by British codebreakers in WWII.",/1944colossus.jpg
+5,1948,"First Stored Program","The Manchester 'Baby' successfully executes the very first stored program, proving the viability of the von Neumann architecture.",/1948firstprogram.jpg
+6,1949,CSIRAC,"Australia's first digital computer, the CSIRAC, runs its first test program. It is the oldest surviving electronic computer in the world today.",/1949Csirac.jpg
+7,1951,"Ferranti Mark 1 Sold","The Ferranti Mark 1 becomes the world's first commercially available general-purpose electronic computer to be sold.",/1951ferrantimk1sold.jpg
+8,1953,"IBM 701 Electronic Computer","IBM releases the 701, its first commercial scientific computer and the first mass-produced mainframe computer.",/1953IBCelectronic.jpg
+9,1956,"Direct Keyboard Input","MIT's TX-0 experimental computer is completed. It is widely considered the first computer to feature a keyboard for direct input.",/1956keyboardinput.jpg
+10,1981,"IBM Personal Computer","IBM introduces its Personal Computer (PC), making computing accessible to businesses and homes, and setting the standard for the modern industry.",/1981IBMpc.jpg
+11,1989,"Intel 486 Microprocessor","Intel releases the 80486 microprocessor, the first to offer a built-in math coprocessor, significantly boosting computing speeds.",/1989intelmicroprocessor.jpg
+12,1995,"IBM ThinkPad 701C","IBM introduces the ThinkPad 701C, featuring its famous expanding 'butterfly' keyboard, showcasing early portable computing innovation.",/1995IBMthinkpad.jpg
+13,1998,"Linux Supercomputing","The Avalon supercomputer is built using 140 Alpha processors running Linux, proving that open-source software could power high-performance computing.",/1998linuxsupercomputing.jpg
+14,2008,"MacBook Air","Apple introduces the incredibly thin MacBook Air, completely redefining the design standard for modern, ultra-portable laptops.",/2008MacbookAir.jpg
+15,2014,"Michigan Micro Motes","Researchers at the University of Michigan create the Micro Mote (M3), the world's smallest computer, measuring just fractions of a millimeter.",/2014micromote.jpg
